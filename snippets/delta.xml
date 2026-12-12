@@ -35,6 +35,8 @@
     <project path="libcore" name="android_libcore" groups="pdk" remote="deltaprjkts" />
     <project path="external/hardened_malloc" name="hardened_malloc" groups="pdk" remote="grapheneos" />
     <project path="frameworks/base" name="android_frameworks_base" groups="pdk-cw-fs,pdk-fs,sysui-studio" remote="deltaprjkts" />
+    <project path="system/core" name="android_system_core" groups="pdk" remote="deltaprjkts" />
+    <project path="system/sepolicy" name="android_system_sepolicy" groups="pdk" remote="deltaprjkts" />
     
     <!-- Packages -->
     <project path="external/vanadium" name="platform_external_vanadium" groups="pdk" remote="grapheneos-gitlab" clone-depth="1"/>
