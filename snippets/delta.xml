@@ -54,12 +54,13 @@
     <project path="fdroid/apps/Droid-ify" name="fdroid_apps_Droid-ify" groups="notdefault,fdroid-pkgs" remote="deltapkgs" />
     <project path="fdroid/apps/HeliBoard" name="fdroid_apps_HeliBoard" groups="notdefault,fdroid-pkgs" remote="deltapkgs" />
 
-	<!-- Vendor -->
+    <!-- Vendor -->
     <project path="vendor/lineage" name="android_vendor_lineage" remote="deltaprjkts" />
-    <project path="vendor/addons" name="android_vendor_addons" remote="deltaprjkts" />
 
     <!-- GMSCompat -->
     <project name="platform_packages_apps_AppCompatConfig" path="packages/apps/AppCompatConfig" remote="grapheneos" groups="pdk-fs" clone-depth="1"/>
     <project name="platform_packages_apps_GmsCompat" path="packages/apps/GmsCompat" remote="grapheneos" groups="pdk-fs"/>
+    <project name="platform_packages_apps_NetworkLocation" path="packages/apps/NetworkLocation" remote="grapheneos" groups="pdk-fs" clone-depth="1"/>
     <project name="platform_external_GmsCompatConfig" path="external/GmsCompatConfig" remote="grapheneos" groups="pdk-fs" clone-depth="1"/>
+    <project name="platform_external_AppCompatConfig" path="external/AppCompatConfig" remote="grapheneos" groups="pdk-fs" clone-depth="1"/>
 </manifest>
